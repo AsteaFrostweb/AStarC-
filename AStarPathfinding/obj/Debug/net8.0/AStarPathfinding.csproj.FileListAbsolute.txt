@@ -1,0 +1,14 @@
+C:\Users\morga\source\repos\AStarPathfinding\AStarPathfinding\bin\Debug\net8.0\AStarPathfinding.exe
+C:\Users\morga\source\repos\AStarPathfinding\AStarPathfinding\bin\Debug\net8.0\AStarPathfinding.deps.json
+C:\Users\morga\source\repos\AStarPathfinding\AStarPathfinding\bin\Debug\net8.0\AStarPathfinding.runtimeconfig.json
+C:\Users\morga\source\repos\AStarPathfinding\AStarPathfinding\bin\Debug\net8.0\AStarPathfinding.dll
+C:\Users\morga\source\repos\AStarPathfinding\AStarPathfinding\bin\Debug\net8.0\AStarPathfinding.pdb
+C:\Users\morga\source\repos\AStarPathfinding\AStarPathfinding\obj\Debug\net8.0\AStarPathfinding.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\morga\source\repos\AStarPathfinding\AStarPathfinding\obj\Debug\net8.0\AStarPathfinding.AssemblyInfoInputs.cache
+C:\Users\morga\source\repos\AStarPathfinding\AStarPathfinding\obj\Debug\net8.0\AStarPathfinding.AssemblyInfo.cs
+C:\Users\morga\source\repos\AStarPathfinding\AStarPathfinding\obj\Debug\net8.0\AStarPathfinding.csproj.CoreCompileInputs.cache
+C:\Users\morga\source\repos\AStarPathfinding\AStarPathfinding\obj\Debug\net8.0\AStarPathfinding.dll
+C:\Users\morga\source\repos\AStarPathfinding\AStarPathfinding\obj\Debug\net8.0\refint\AStarPathfinding.dll
+C:\Users\morga\source\repos\AStarPathfinding\AStarPathfinding\obj\Debug\net8.0\AStarPathfinding.pdb
+C:\Users\morga\source\repos\AStarPathfinding\AStarPathfinding\obj\Debug\net8.0\AStarPathfinding.genruntimeconfig.cache
+C:\Users\morga\source\repos\AStarPathfinding\AStarPathfinding\obj\Debug\net8.0\ref\AStarPathfinding.dll
